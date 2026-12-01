@@ -12,14 +12,14 @@ jobs:
     steps:
       - name: Checkout validate-esp-idf-lib-component
         # v6.0.2
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: esp-idf-lib/validate-esp-idf-lib-component
           ref: main
 
       - name: Setup python
         # v5
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -31,7 +31,7 @@ jobs:
 
       - name: Checkout the component under test
         # v6.0.2
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           path: repo
           submodules: recursive
